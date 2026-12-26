@@ -1,0 +1,4 @@
+LIBRARY XINPUT1_3
+EXPORTS
+    XInputGetState=AliceGetState@8 @2
+    XInputSetState=AliceSetState@8 @3
