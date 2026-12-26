@@ -1,6 +1,8 @@
 # AlicePad · Alice: Madness Returns
 
-**[Download for Windows · AlicePad.exe](https://github.com/scvnkl/alice-madness-returns-dualsense/releases/latest/download/AlicePad.exe)**  ·  [Русская инструкция](README.ru.md)
+**English** · [Русский](README.ru.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Polski](README.pl.md) · [Українська](README.uk.md) · [简体中文](README.zh-CN.md)
+
+**[Download for Windows · AlicePad.exe](https://github.com/scvnkl/alice-madness-returns-dualsense/releases/latest/download/AlicePad.exe)**
 
 Play the **Steam edition** with a DualSense over Bluetooth or USB. AlicePad reads the controller directly and passes buttons, sticks and rumble through a small XInput adapter. One standalone file. No virtual controller driver.
 

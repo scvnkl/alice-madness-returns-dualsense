@@ -1,6 +1,8 @@
 # AlicePad · Alice: Madness Returns
 
-**[Скачать для Windows · AlicePad.exe](https://github.com/scvnkl/alice-madness-returns-dualsense/releases/latest/download/AlicePad.exe)**  ·  [English](README.md)
+[English](README.md) · **Русский** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Polski](README.pl.md) · [Українська](README.uk.md) · [简体中文](README.zh-CN.md)
+
+**[Скачать для Windows · AlicePad.exe](https://github.com/scvnkl/alice-madness-returns-dualsense/releases/latest/download/AlicePad.exe)**
 
 Поддержка DualSense по Bluetooth и USB для **версии из Steam**. AlicePad напрямую считывает ввод, передаёт кнопки и стики через адаптер XInput и возвращает вибрацию от игры. Всё в одном файле. Драйвер виртуального геймпада не требуется.
 
